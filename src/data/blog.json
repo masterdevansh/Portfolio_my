@@ -1,0 +1,26 @@
+[
+  {
+    "id": "blog-1",
+    "title": "Minimizing Cognitive Load in Dashboard Layouts",
+    "date": "May 14, 2026",
+    "readTime": "6 min read",
+    "desc": "How reducing visual clutter and grouping key metrics increases user analytics retention.",
+    "category": "Design Strategy"
+  },
+  {
+    "id": "blog-2",
+    "title": "Why Monospaced Typography Works for High-Contrast Sites",
+    "date": "April 28, 2026",
+    "readTime": "4 min read",
+    "desc": "An editorial analysis of typewriter aesthetics in modern luxury portfolios.",
+    "category": "Typography"
+  },
+  {
+    "id": "blog-3",
+    "title": "Lenis vs Native: The UX of Smooth Scroll in 2026",
+    "date": "March 11, 2026",
+    "readTime": "8 min read",
+    "desc": "Exploring accessibility guidelines, performance overhead, and device-native scroll behaviors.",
+    "category": "Development"
+  }
+]

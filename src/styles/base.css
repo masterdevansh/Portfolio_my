@@ -1,0 +1,147 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    border-radius: 0 !important;
+    min-width: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+html::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+    overflow-x: hidden;
+    width: 100%;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+img,
+video,
+canvas,
+iframe,
+svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+    margin: 0;
+    background: var(--black);
+    color: var(--white);
+    font-family: Inter, Arial, sans-serif;
+    font-size: var(--body);
+    line-height: 1.6;
+    cursor: none;
+    position: relative;
+}
+
+body.locked {
+    overflow: hidden;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: none;
+    border: 0;
+    background: transparent;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--black);
+}
+
+/* Custom Interactive Cursor */
+.cursor {
+    position: fixed;
+    z-index: 9999;
+    left: var(--x);
+    top: var(--y);
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--white);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    mix-blend-mode: difference;
+}
+
+.cursor i {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: var(--white);
+    top: 10px;
+    left: 10px;
+}
+
+/* Enable default cursor pointer in Admin mode */
+body[data-page="admin"],
+body[data-page="admin"] input,
+body[data-page="admin"] textarea {
+    cursor: auto !important;
+}
+body[data-page="admin"] a,
+body[data-page="admin"] button,
+body[data-page="admin"] select,
+body[data-page="admin"] input[type="submit"],
+body[data-page="admin"] .admin-btn,
+body[data-page="admin"] .bracket-link {
+    cursor: pointer !important;
+}
+
+/* Global Cursor Glow System */
+.global-cursor-glow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 380px;
+    height: 380px;
+    background: radial-gradient(circle, color-mix(in srgb, var(--accent) 9%, transparent) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: -1;
+    border-radius: 50% !important;
+    transform: translate3d(0px, 0px, 0) translate(-50%, -50%);
+    will-change: transform;
+    transition: opacity 0.5s ease, width 0.4s cubic-bezier(0.25, 1, 0.5, 1), height 0.4s cubic-bezier(0.25, 1, 0.5, 1), background 0.4s ease;
+    opacity: 0;
+}
+
+/* Dynamic glow intensity and size increase when hovering interactive elements */
+.global-cursor-glow.hovering {
+    width: 580px;
+    height: 580px;
+    background: radial-gradient(circle, color-mix(in srgb, var(--accent) 15%, transparent) 0%, transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .global-cursor-glow {
+        display: none !important;
+    }
+}
+

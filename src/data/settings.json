@@ -1,0 +1,24 @@
+{
+  "theme": {
+    "accents": ["#246BFD", "#B6FF00", "#FF5C00", "#9D4EDD", "#FF3347"],
+    "currentAccent": "#246BFD"
+  },
+  "site": {
+    "wordmark": "DEVANSH",
+    "wordmarkAccent": "DESIGN",
+    "availability": "AVAILABLE FROM JULY 2026",
+    "location": "INDIA / WORKING WORLDWIDE",
+    "email": "hello@devanshdesign.design",
+    "resumeUrl": "/resume.pdf"
+  },
+  "home": {
+    "heroLabelLeft": "INDEPENDENT UI/UX DESIGNER",
+    "heroLabelRight": "AVAILABLE FOR SELECT PROJECTS",
+    "heroTitle1": "DESIGNING",
+    "heroTitle2": "DIGITAL",
+    "heroTitle3": "EXPERIENCES",
+    "heroDescription": "UI/UX Designer creating meaningful products through research, strategy and interface design.",
+    "philosophyQuote": "“GOOD DESIGN MAKES<br>THE COMPLEX <i>FEEL OBVIOUS.</i>”",
+    "philosophyAuthor": "— DEVANSH / DESIGN PHILOSOPHY"
+  }
+}

@@ -1,0 +1,8 @@
+[
+  { "label": "HOME", "url": "/" },
+  { "label": "ABOUT", "url": "/about.html" },
+  { "label": "WORK", "url": "/work.html" },
+  { "label": "CASE STUDIES", "url": "/case-studies.html" },
+  { "label": "SERVICES", "url": "/services.html" },
+  { "label": "CONTACT", "url": "/contact.html" }
+]

@@ -1,0 +1,11 @@
+{
+  "title": "Devansh | UI/UX Designer",
+  "description": "UI/UX Designer creating meaningful products through research, strategy and interface design.",
+  "keywords": "UI/UX Designer, Product Design, Interface Design, Portfolio, Devansh",
+  "ogImage": "/og-image.jpg",
+  "twitterCard": "summary_large_image",
+  "canonicalUrl": "https://devanshdesign.design",
+  "schemaMarkup": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Person\",\n  \"name\": \"Devansh\",\n  \"jobTitle\": \"UI/UX Designer\",\n  \"url\": \"https://devanshdesign.design\"\n}",
+  "robots": "User-agent: *\nAllow: /",
+  "sitemap": "https://devanshdesign.design/sitemap.xml"
+}

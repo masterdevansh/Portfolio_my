@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ui-design",
+    "index": "01",
+    "title": "UI Design",
+    "desc": "Purposeful interfaces with a distinct visual point of view.",
+    "deliverables": "Visual direction / Responsive UI / Handoff",
+    "price": "$1,800"
+  },
+  {
+    "id": "ux-design",
+    "index": "02",
+    "title": "UX Design",
+    "desc": "Useful products grounded in user needs and business outcomes.",
+    "deliverables": "Audit / Flows / Validation",
+    "price": "$2,200"
+  },
+  {
+    "id": "website-design",
+    "index": "03",
+    "title": "Website Design",
+    "desc": "Editorial websites that communicate clearly and convert.",
+    "deliverables": "Strategy / UX / UI / Handoff",
+    "price": "$2,800"
+  },
+  {
+    "id": "mobile-design",
+    "index": "04",
+    "title": "Mobile Design",
+    "desc": "Native-feeling experiences designed for daily use.",
+    "deliverables": "Strategy / UX / UI / Prototype",
+    "price": "$3,500"
+  },
+  {
+    "id": "dashboard-design",
+    "index": "05",
+    "title": "Dashboard Design",
+    "desc": "Clear information architecture for data-rich products.",
+    "deliverables": "IA / Dashboard UX / System",
+    "price": "$4,000"
+  },
+  {
+    "id": "design-systems",
+    "index": "06",
+    "title": "Design Systems",
+    "desc": "Scalable foundations that help teams ship consistently.",
+    "deliverables": "Audit / Tokens / Components",
+    "price": "$3,200"
+  },
+  {
+    "id": "user-research",
+    "index": "07",
+    "title": "User Research",
+    "desc": "Practical insight that removes guesswork from decisions.",
+    "deliverables": "Interviews / Synthesis / Report",
+    "price": "$2,000"
+  },
+  {
+    "id": "prototyping",
+    "index": "08",
+    "title": "Prototyping",
+    "desc": "Interactive prototypes that communicate the real experience.",
+    "deliverables": "Motion / Interaction / Testing",
+    "price": "$1,500"
+  }
+]

@@ -1,0 +1,20 @@
+/* Hidden Helper */
+[hidden] {
+    display: none !important;
+}
+
+/* GSAP Opacity & Slide reveals helpers */
+.reveal {
+    opacity: 1; /* Handled dynamically via ScrollTrigger/GSAP timelines */
+}
+
+.reveal-line {
+    display: block;
+    overflow: hidden;
+    line-height: 1.2;
+}
+
+.reveal-line span {
+    display: block;
+    transform: translateY(100%);
+}

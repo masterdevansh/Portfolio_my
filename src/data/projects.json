@@ -1,0 +1,194 @@
+[
+  {
+    "id": "orbit",
+    "title": "Orbit Finance",
+    "type": "Mobile Apps",
+    "tag": "Fintech / Product Design",
+    "desc": "A calmer way to understand, grow, and move your money.",
+    "accent": "#246BFD",
+    "metric": "+42% activation",
+    "year": "2026",
+    "featured": true,
+    "thumbnail": "",
+    "sections": [
+      {
+        "id": "orbit-sec-1",
+        "title": "Project Overview",
+        "description": "A focused end-to-end product engagement built to create clarity, confidence and measurable growth.",
+        "images": []
+      },
+      {
+        "id": "orbit-sec-2",
+        "title": "The Challenge",
+        "description": "Research, iteration and close collaboration shaped a focused solution that balances user needs with business goals.",
+        "images": []
+      },
+      {
+        "id": "orbit-sec-3",
+        "title": "User Research",
+        "description": "Conducted quantitative and qualitative analysis to identify key user pain points in finance management.\n\nFound that users feel overwhelmed by too many metrics. Minimal layout design reduces cognitive load.",
+        "images": []
+      },
+      {
+        "id": "orbit-sec-4",
+        "title": "Wireframes & Flows",
+        "description": "Mapped seamless journeys for sending, receiving, and tracking transaction statistics.\n\nDesigned simple high-fidelity wireframes following Swiss editorial typographic rules.",
+        "images": []
+      },
+      {
+        "id": "orbit-sec-5",
+        "title": "Final UI & Results",
+        "description": "Delivered elegant responsive screens using monospace details and stark editorial layouts.\n\nSaw a measurable +42% activation increase in our focus group testing phases.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "pulse",
+    "title": "Pulse Analytics",
+    "type": "SaaS",
+    "tag": "SaaS / Dashboard",
+    "desc": "Turning complex product signals into confident decisions.",
+    "accent": "#B6FF00",
+    "metric": "2.4x faster",
+    "year": "2025",
+    "featured": true,
+    "thumbnail": "",
+    "sections": [
+      {
+        "id": "pulse-sec-1",
+        "title": "Project Overview",
+        "description": "A focused end-to-end product engagement built to create clarity, confidence and measurable growth.",
+        "images": []
+      },
+      {
+        "id": "pulse-sec-2",
+        "title": "Data Pipeline Challenge",
+        "description": "Research, iteration and close collaboration shaped a focused solution that balances user needs with business goals.\n\nGathered dashboard telemetry to isolate chart configurations driving data latency.",
+        "images": []
+      },
+      {
+        "id": "pulse-sec-3",
+        "title": "User Flow & Grid layout",
+        "description": "Implemented drag-and-drop dashboard panel configuration flows with instantaneous previews.\n\nEnforced strict grids aligning charts, details, metadata labels, and time controls.",
+        "images": []
+      },
+      {
+        "id": "pulse-sec-4",
+        "title": "Results & Lessons",
+        "description": "Achieved a measurable 2.4x faster time-to-insight metric for pilot test users.\n\nContextual help and hover indicators prevent complex data systems from feeling overwhelming.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "sora",
+    "title": "Sora Living",
+    "type": "E-Commerce",
+    "tag": "Commerce / Web",
+    "desc": "A thoughtful shopping experience for design-led homes.",
+    "accent": "#FF5C00",
+    "metric": "+68% conversion",
+    "year": "2025",
+    "featured": true,
+    "thumbnail": "",
+    "sections": [
+      {
+        "id": "sora-sec-1",
+        "title": "Overview",
+        "description": "A focused end-to-end product engagement built to create clarity, confidence and measurable growth.",
+        "images": []
+      },
+      {
+        "id": "sora-sec-2",
+        "title": "Funnel Audit Findings",
+        "description": "Audited check-out completion funnels to detect shopping cart abandonment drop-offs.\n\nComplex input forms and nested address details created checkout anxiety. Redesigned to one-step processes.",
+        "images": []
+      },
+      {
+        "id": "sora-sec-3",
+        "title": "Visual Design & System",
+        "description": "Standardized border lines, aspect ratios, and hover transitions for shopping items.\n\nCreated a clean editorial shop UI prioritizing typography and ample whitespace.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "nova",
+    "title": "Nova Health",
+    "type": "Dashboard",
+    "tag": "Health / Platform",
+    "desc": "Care coordination designed around humans, not forms.",
+    "accent": "#9D4EDD",
+    "metric": "-31% admin time",
+    "year": "2024",
+    "featured": true,
+    "thumbnail": "",
+    "sections": [
+      {
+        "id": "nova-sec-1",
+        "title": "Clinical Context",
+        "description": "Observed clinical staff using traditional coordination systems during hectic hospital shifts.\n\nDoctors spend hours completing repetitive patient profile details. Built auto-populate metadata widgets.",
+        "images": []
+      },
+      {
+        "id": "nova-sec-2",
+        "title": "Stark Dashboard Solution",
+        "description": "Engineered a high-contrast dark dashboard ensuring ease of use under hospital lighting.\n\nDecreased coordination administrative time by a measurable -31% in user studies.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "arc",
+    "title": "Arc Studio",
+    "type": "Branding",
+    "tag": "Identity / Website",
+    "desc": "A distinct digital identity for an ambitious architecture studio.",
+    "accent": "#FF3347",
+    "metric": "+120% inquiries",
+    "year": "2024",
+    "featured": false,
+    "thumbnail": "",
+    "sections": [
+      {
+        "id": "arc-sec-1",
+        "title": "Brand Strategy",
+        "description": "Analyzed competitor positioning and targeted audiences seeking premium architecture services.\n\nArchitects sell stories, not just houses. The website must feel like a modern curated art gallery.",
+        "images": []
+      },
+      {
+        "id": "arc-sec-2",
+        "title": "Web Blueprint",
+        "description": "Created asymmetrical grids mimicking physical architecture layout blueprints.\n\nStark visual simplicity projects luxury and commands trust from high-value prospects.",
+        "images": []
+      }
+    ]
+  },
+  {
+    "id": "flow",
+    "title": "Flow Team",
+    "type": "Web Design",
+    "tag": "Collaboration / Web",
+    "desc": "Making async teamwork feel clear, quick, and connected.",
+    "accent": "#00D9FF",
+    "metric": "94% satisfaction",
+    "year": "2023",
+    "featured": false,
+    "thumbnail": "",
+    "sections": [
+      {
+        "id": "flow-sec-1",
+        "title": "Async Collaboration Study",
+        "description": "Conducted remote workshops mapping coordination breakdown points in global software teams.\n\nConstant check-ins create meeting fatigue. The interface must prioritize async progress reports.",
+        "images": []
+      },
+      {
+        "id": "flow-sec-2",
+        "title": "Interface Design & Team Response",
+        "description": "Developed visual indicators separating urgent blockages from minor feedback notes.\n\nLogged a high 94% team satisfaction rating during our clinical pilot testing phase.",
+        "images": []
+      }
+    ]
+  }
+]

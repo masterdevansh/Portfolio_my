@@ -1,0 +1,61 @@
+/* Keyframes */
+@keyframes ticker {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes grid {
+    to {
+        background-position: 35px 35px;
+    }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Animations Classes */
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Ticker Marquee Banner */
+.ticker {
+    border-block: 1px solid var(--border);
+    overflow: hidden;
+    width: 100%;
+}
+
+.ticker>div {
+    display: flex;
+    width: max-content;
+    animation: ticker 20s linear infinite;
+}
+
+.ticker span {
+    font-size: 45px;
+    font-weight: 900;
+    letter-spacing: -.06em;
+    padding: 13px 30px;
+    text-transform: uppercase;
+}
+
+.ticker i {
+    color: var(--accent);
+    font-style: normal;
+}
+
+/* Global Progress Bar Indicator */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 2px;
+    background: var(--accent);
+    z-index: 10001;
+    width: 0%;
+    pointer-events: none;
+}
